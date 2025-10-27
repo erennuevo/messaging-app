@@ -1,0 +1,44 @@
+package app.entities;
+
+import javax.persistence.*;
+
+@Entity
+public class User {
+
+	@Id
+	@GeneratedValue(strategy =  GenerationType.IDENTITY)
+	@Column
+	private Long pk;
+
+	@Column
+	private String name;
+	
+	@Column
+	private String cellphoneNumber;
+	
+	
+	public Long getPk() {
+		return pk;
+	}
+
+	public void setPk(Long pk) {
+		this.pk = pk;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public String getCellphoneNumber() {
+		return cellphoneNumber;
+	}
+
+	public void setCellphoneNumber(String cellphoneNumber) {
+		this.cellphoneNumber = cellphoneNumber;
+	}
+}
+
